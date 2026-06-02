@@ -1,0 +1,159 @@
+/* ===== RESET ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* ===== NAVBAR ===== */
+header{
+    background: #111;
+    padding: 15px 50px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: white;
+    font-size: 30px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+nav ul li{
+    margin-left: 25px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: orange;
+}
+
+/* ===== CONTACT PAGE ===== */
+
+.page{
+    background: #f8f8f8;
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== HEADING ===== */
+
+.page h2{
+    font-size: 45px;
+    margin-bottom: 30px;
+    color: #222;
+    position: relative;
+}
+
+.page h2::after{
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: orange;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* ===== FORM ===== */
+
+form{
+    background: white;
+    padding: 35px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUT FIELDS */
+
+form input,
+form textarea{
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus{
+    border-color: orange;
+}
+
+/* TEXTAREA */
+
+form textarea{
+    resize: none;
+    height: 120px;
+}
+
+/* BUTTON */
+
+form button{
+    background: orange;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background: darkorange;
+}
+
+
+/* ===== FOOTER ===== */
+footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+    form{
+        width: 90%;
+    }
+
+    .page h2{
+        font-size: 35px;
+    }
+}
+
